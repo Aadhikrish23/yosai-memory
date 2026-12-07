@@ -1,0 +1,5 @@
+{
+  "vaultPath": "C:\\Memory\\Vault",
+  "statePath": "C:\\Memory\\_gateway-state",
+  "agent": "claude-code"
+}

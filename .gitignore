@@ -1,0 +1,6 @@
+node_modules/
+dist/
+yosai.config.json
+.env
+.superpowers/
+yosai.mirror.json
