@@ -8,8 +8,7 @@ is only a **proposal** until you approve it.
 
 ## How to use this guide
 
-1. The repository is private. Accept the GitHub invitation first.
-2. Open your coding agent and paste:
+Open your coding agent and paste:
 
 > Clone https://github.com/Aadhikrish23/yosai-memory, read SETUP.md and set it up on this computer for me. Follow
 > the rules in it.
